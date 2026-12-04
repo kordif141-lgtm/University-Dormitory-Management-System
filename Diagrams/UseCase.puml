@@ -1,0 +1,44 @@
+
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+skinparam shadowing false
+
+actor "دانشجو" as Student
+actor "مدیر خوابگاه" as Manager
+actor "مسئول خوابگاه" as Staff
+
+rectangle "سامانه مدیریت خوابگاه دانشگاه" {
+
+  usecase "مشاهده اطلاعات اتاق ها" as UC1
+  usecase "مشاهده ظرفیت اتاق ها" as UC2
+  usecase "مشاهده خدمات خوابگاه" as UC3
+  usecase "ثبت درخواست خدمات" as UC4
+  usecase "مشاهده اطلاعیه ها" as UC5
+
+  usecase "مدیریت اتاق ها" as UC6
+  usecase "مدیریت اطلاعات دانشجویان" as UC7
+  usecase "مدیریت خدمات" as UC8
+  usecase "انتشار اطلاعیه ها" as UC9
+
+  usecase "بررسی درخواست خدمات" as UC10
+  usecase "پیگیری درخواست خدمات" as UC11
+  usecase "ثبت گزارش خدمات" as UC12
+}
+
+Student -- UC1
+Student -- UC2
+Student -- UC3
+Student -- UC4
+Student -- UC5
+
+Manager -- UC6
+Manager -- UC7
+Manager -- UC8
+Manager -- UC9
+
+Staff -- UC10
+Staff -- UC11
+Staff -- UC12
+
+@enduml
